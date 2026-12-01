@@ -1,4 +1,4 @@
-# Hi, I'm Zaiba 👋
+# Hi, I'm Zaiba 
 
 I'm an MS student in **Statistics & Machine Learning at Northeastern University** in Boston. Most of my work sits where statistics meets health data: drug safety signals, biosignals, medical literature, and clinical prediction. I like projects that start with a real question and end with something people can use.
 
